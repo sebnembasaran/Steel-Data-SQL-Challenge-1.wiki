@@ -1,0 +1,1 @@
+![image](https://github.com/sebnembasaran/Steel-Data-SQL-Challenge-1/assets/79095186/83254a44-46bd-4d78-9172-2917f1adcfb9)
